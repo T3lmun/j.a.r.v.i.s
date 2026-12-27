@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="mn" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>J.A.R.V.I.S. Assistant</title>
+    <meta name="description" content="Futuristic Stark-inspired AI personal assistant for Тэлмүүн Sir with Mongolian and English live voice, advanced mathematics, Mongolian history and language expertise, live web search citations, weather, offline commands, and installable iPhone PWA support." />
+    <meta property="og:title" content="J.A.R.V.I.S. Assistant" />
+    <meta property="og:description" content="Real-time Mongolian & English AI voice assistant for Тэлмүүн Sir with Gemini Live speech-to-speech, math verification, history, search citations, weather, and iPhone PWA install." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#030712" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#030712" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#06b6d4" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="J.A.R.V.I.S." />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="167x167" href="/apple-touch-icon-167x167.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png" />
+    <!-- iOS Standalone Splash Screens (including iPhone 12 mini: 375x812 @3x) -->
+    <link rel="apple-touch-startup-image" href="/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#030712] text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-100">
+    <div id="root">
+      <!-- Minimal dark-navy & cyan splash screen shown before JS hydrates -->
+      <div style="min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#07243c 0%,#030712 68%);color:#a5f3fc;font-family:'Exo 2',system-ui,sans-serif;">
+        <img src="/pwa-192x192.png" alt="J.A.R.V.I.S." width="96" height="96" style="border-radius:22px;margin-bottom:16px;box-shadow:0 0 32px rgba(6,182,212,0.35);" />
+        <div style="font-size:18px;font-weight:700;letter-spacing:0.16em;">J.A.R.V.I.S. 2.0</div>
+        <div style="font-size:12px;color:#38bdf8;margin-top:6px;">Тэлмүүн Sir</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

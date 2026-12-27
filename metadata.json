@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Assistant",
+  "description": "Futuristic Stark-inspired AI personal assistant for Тэлмүүн Sir with Mongolian and English chat, voice control, live web search citations, weather, offline commands, and installable PWA support.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#030712" />
+    <title>J.A.R.V.I.S. 2.0 — Офлайн</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 50% 35%, #07243c 0%, #030712 68%);
+        color: #e2e8f0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        padding: env(safe-area-inset-top, 16px) 24px env(safe-area-inset-bottom, 24px);
+        text-align: center;
+      }
+      .card {
+        max-width: 360px;
+        width: 100%;
+        background: rgba(6, 15, 32, 0.88);
+        border: 1px solid rgba(34, 211, 238, 0.28);
+        border-radius: 20px;
+        padding: 32px 24px;
+      }
+      .ring {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 20px;
+        border-radius: 50%;
+        border: 2px solid rgba(34, 211, 238, 0.7);
+        box-shadow: 0 0 28px rgba(6, 182, 212, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #67e8f9;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 0.14em;
+      }
+      h1 {
+        font-size: 20px;
+        color: #cffafe;
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.55;
+        color: #94a3b8;
+        margin-bottom: 22px;
+      }
+      button {
+        width: 100%;
+        min-height: 48px;
+        border: none;
+        border-radius: 12px;
+        background: #22d3ee;
+        color: #020617;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="ring">J.A.R.V.I.S.</div>
+      <h1>Интернет холболтгүй байна</h1>
+      <p>
+        Тэлмүүн Sir, төхөөрөмж одоогоор офлайн байна. Сүлжээнд дахин холбогдсоны дараа AI чат, вэб хайлт болон Gemini Live дуу хоолойн яриа сэргэнэ.
+      </p>
+      <button type="button" onclick="location.reload()">Дахин холбогдох</button>
+    </main>
+  </body>
+</html>
